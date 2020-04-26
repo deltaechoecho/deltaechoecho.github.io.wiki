@@ -2,8 +2,8 @@
 
 `> You must choose:`
 
-`* [[Haunted Earth]]
+* [[Haunted Earth]]
 * [[Hothouse Earth]]
-* [[Harrowed Earth]]`
+* [[Harrowed Earth]]
 
-`>[choose](https://www.surveymonkey.com/r/9RL7DKK)`
+> [choose](https://www.surveymonkey.com/r/9RL7DKK)
