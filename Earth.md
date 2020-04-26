@@ -1,6 +1,6 @@
 `> Hello World`
 
-`> You must choose:`
+`> Please select:`
 
 * [[Haunted Earth]]
 * [[Hothouse Earth]]
