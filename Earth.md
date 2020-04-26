@@ -1,5 +1,6 @@
 `> Hello World`
 
-> You must choose:
+`> You must choose:`
+
 > * Haunted Earth
 > * Hothouse Earth 
