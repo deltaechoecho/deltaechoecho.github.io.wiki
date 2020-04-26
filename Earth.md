@@ -6,4 +6,4 @@
 * [[Hothouse Earth]]
 * [[Harrowed Earth]]
 
-> [choose](https://www.surveymonkey.com/r/9RL7DKK)
+> [Choose](https://www.surveymonkey.com/r/9RL7DKK)
